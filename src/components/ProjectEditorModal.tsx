@@ -26,23 +26,23 @@ const PROJECT_TYPES: ProjectType[] = [
 const GALLERY_PRESETS = [
   {
     label: 'Contemporary Villa',
-    url: '/src/assets/images/project_coastal_residence_1796528229779.jpg',
+    url: 'src/assets/images/project_coastal_residence_1796528229779.jpg',
   },
   {
     label: 'Courtyard Duplex',
-    url: '/src/assets/images/project_courtyard_duplex_1796528230094.jpg',
+    url: 'src/assets/images/project_courtyard_duplex_1796528230094.jpg',
   },
   {
     label: 'Horizontal Bungalow',
-    url: '/src/assets/images/project_minimalist_bungalow_1796528231497.jpg',
+    url: 'src/assets/images/project_minimalist_bungalow_1796528231497.jpg',
   },
   {
     label: 'River-View Estate',
-    url: '/src/assets/images/project_hillside_estate_1796528232147.jpg',
+    url: 'src/assets/images/project_hillside_estate_1796528232147.jpg',
   },
   {
     label: 'Signature Residence',
-    url: '/src/assets/images/hero_custom_villa_1796528229501.jpg',
+    url: 'src/assets/images/hero_custom_villa_1796528229501.jpg',
   },
 ];
 

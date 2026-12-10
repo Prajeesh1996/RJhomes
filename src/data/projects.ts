@@ -4,7 +4,7 @@ export const BUSINESS_CONTACT = {
   brandName: 'Aarjay Homes',
   legalName: 'Aarjay Homes Pvt. Ltd.',
   tagline: 'Quality meets expectations',
-  logoBannerUrl: '/assets/aistudio/WhatsApp_Image_2026-12-08_at_11.46.24_0868a144.jpeg',
+  logoBannerUrl: 'assets/aistudio/WhatsApp_Image_2026-12-08_at_11.46.24_0868a144.jpeg',
   instagramUrl: 'https://www.instagram.com/aarjayhomes2026/',
   instagramHandle: '@aarjayhomes2026',
   phoneDisplay: '+91 98470 20260',
@@ -22,8 +22,8 @@ export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${BUSINESS_CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
 
-export const HERO_IMAGE = '/src/assets/images/hero_custom_villa_1796528229501.jpg';
-export const ABOUT_TEAM_IMAGE = '/src/assets/images/about_construction_team_1796528232874.jpg';
+export const HERO_IMAGE = 'src/assets/images/hero_custom_villa_1796528229501.jpg';
+export const ABOUT_TEAM_IMAGE = 'src/assets/images/about_construction_team_1796528232874.jpg';
 
 export interface HeroSlide {
   id: string;
@@ -38,7 +38,7 @@ export interface HeroSlide {
 export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-panampilly',
-    imageUrl: '/src/assets/images/hero_custom_villa_1796528229501.jpg',
+    imageUrl: 'src/assets/images/hero_custom_villa_1796528229501.jpg',
     kicker: 'Aarjay Homes Pvt. Ltd. · Ernakulam, Kerala',
     headline: 'Crafting custom homes where quality meets expectations.',
     subcopy:
@@ -48,7 +48,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-kakkanad',
-    imageUrl: '/src/assets/images/project_courtyard_duplex_1796528230094.jpg',
+    imageUrl: 'src/assets/images/project_courtyard_duplex_1796528230094.jpg',
     kicker: 'Turnkey Architecture & Execution · Greater Kochi',
     headline: 'Designed for Kerala climate, built to endure generations.',
     subcopy:
@@ -58,7 +58,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-aluva',
-    imageUrl: '/src/assets/images/project_hillside_estate_1796528232147.jpg',
+    imageUrl: 'src/assets/images/project_hillside_estate_1796528232147.jpg',
     kicker: 'Dedicated Site Supervision · Local & NRI Homeowners',
     headline: 'Single-point accountability from blueprint to key handover.',
     subcopy:
@@ -116,7 +116,7 @@ export const CAPABILITIES: CapabilityItem[] = [
       '2D working floor plans & photorealistic 3D exteriors',
       'Corporation / Panchayat permit drawings & stability filings',
     ],
-    imageUrl: '/src/assets/images/project_coastal_residence_1796528229779.jpg',
+    imageUrl: 'src/assets/images/project_coastal_residence_1796528229779.jpg',
   },
   {
     id: 'cap-turnkey',
@@ -131,7 +131,7 @@ export const CAPABILITIES: CapabilityItem[] = [
       'Daily senior site engineer supervision & cube testing',
       'Weekly WhatsApp photo/video progress reports for NRI owners',
     ],
-    imageUrl: '/src/assets/images/about_construction_team_1796528232874.jpg',
+    imageUrl: 'src/assets/images/about_construction_team_1796528232874.jpg',
   },
   {
     id: 'cap-engineering',
@@ -146,7 +146,7 @@ export const CAPABILITIES: CapabilityItem[] = [
       'Multi-coat elastomeric terrace & wet-area waterproofing',
       '48-point independent quality sign-off before every stage bill',
     ],
-    imageUrl: '/src/assets/images/project_hillside_estate_1796528232147.jpg',
+    imageUrl: 'src/assets/images/project_hillside_estate_1796528232147.jpg',
   },
   {
     id: 'cap-interiors',
@@ -161,7 +161,7 @@ export const CAPABILITIES: CapabilityItem[] = [
       '120-point pre-handover snag, pressure & thermal inspection',
       'Complete as-built MEP maps & 12-month workmanship support',
     ],
-    imageUrl: '/src/assets/images/project_minimalist_bungalow_1796528231497.jpg',
+    imageUrl: 'src/assets/images/project_minimalist_bungalow_1796528231497.jpg',
   },
 ];
 
@@ -235,7 +235,7 @@ export const PROJECTS: ProjectItem[] = [
       'Integrated 12,000-litre rainwater harvesting and recharge system',
       'Delivered 10 days ahead of fixed-contract handover schedule',
     ],
-    imageUrl: '/src/assets/images/project_coastal_residence_1796528229779.jpg',
+    imageUrl: 'src/assets/images/project_coastal_residence_1796528229779.jpg',
     featured: true,
   },
   {
@@ -256,7 +256,7 @@ export const PROJECTS: ProjectItem[] = [
       'Custom teak and steel floating staircase with toughened glass balustrades',
       'Zero change-order variance against original itemized INR BOQ',
     ],
-    imageUrl: '/src/assets/images/project_courtyard_duplex_1796528230094.jpg',
+    imageUrl: 'src/assets/images/project_courtyard_duplex_1796528230094.jpg',
     featured: true,
   },
   {
@@ -277,7 +277,7 @@ export const PROJECTS: ProjectItem[] = [
       'Dedicated inverter backup wiring and concealed multi-zone AC routing',
       'Completed in 10 months with 100% owner sign-off at first inspection',
     ],
-    imageUrl: '/src/assets/images/project_minimalist_bungalow_1796528231497.jpg',
+    imageUrl: 'src/assets/images/project_minimalist_bungalow_1796528231497.jpg',
   },
   {
     id: 'proj-aluva-hillside',
@@ -297,7 +297,7 @@ export const PROJECTS: ProjectItem[] = [
       'Covered twin-car porch with dual 7.4 kW EV charging sockets',
       'Built remotely for an NRI family with weekly video walkthroughs',
     ],
-    imageUrl: '/src/assets/images/project_hillside_estate_1796528232147.jpg',
+    imageUrl: 'src/assets/images/project_hillside_estate_1796528232147.jpg',
   },
   {
     id: 'proj-maradu-townhome',
