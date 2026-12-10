@@ -1,0 +1,6 @@
+{
+  "name": "RJ Home",
+  "description": "Custom home construction and residential builders — architectural portfolio, WhatsApp inquiry chat, consultation lead capture, and inquiry management admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
